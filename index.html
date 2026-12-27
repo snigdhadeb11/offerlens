@@ -1,0 +1,25 @@
+<!doctype html><html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Snigdha Deb"><meta name="description" content="Compare Indian job offers after rent, commute, variable pay and relocation. See the first year and the years after."><title>OfferLens · Compare job offers | Snigdha Deb</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><nav><a class="brand" href="./"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#36265b"/><circle cx="16" cy="18" r="9" fill="none" stroke="#f7ce9f" stroke-width="3"/><circle cx="24" cy="22" r="9" fill="none" stroke="white" stroke-width="3"/></svg>OfferLens</a><div class="actions"><button id="how">How it works</button><button class="solid" id="export">Download CSV</button></div></nav></header>
+<main><section class="intro"><div><h1>Which offer leaves you <em>more?</em></h1><p>Compare pay, living costs and the cost of moving. See what changes after year one.</p></div></section>
+<div class="workspace">
+<section class="inputs"><div class="row"><h2>Your offers</h2><div class="actions"><button id="example">Load example</button><button id="clear">Clear</button></div></div>
+<div id="mode">Example figures in rupees · Edit any amount</div>
+<div id="fields"></div>
+<div class="row tools"><button id="extra">＋ Add third offer</button><button id="keep">Save on this device</button></div>
+<p id="notice" role="status"></p>
+</section>
+<section class="output"><div class="result">
+<div class="switch"><button data-year="first" aria-pressed="true">First year</button><button data-year="later" aria-pressed="false">Following years</button></div>
+<div id="answer" aria-live="polite"></div>
+<div id="bars"></div>
+<div class="payout"><label for="bonus">Variable pay received <output id="percent">100%</output></label>
+<input id="bonus" type="range" min="0" max="100" step="1" value="100"><div class="row"><small>None</small><small>Full target</small></div></div>
+<p class="fine">Amounts are before tax and payroll deductions. This is a cash comparison, not a payslip estimate.</p></div>
+<article class="insight"><h3>What would close the gap?</h3><p id="breakEven"></p></article>
+</section></div>
+<section class="detail"><div class="row"><h2>Where the money goes</h2><button id="print">Print / Save PDF</button></div><div class="scroll"><table id="summary"></table></div>
+<p class="tip">Enter annual fixed cash pay separately from target variable pay. Leave out employer contributions, insurance and stock. Include only costs you expect to pay yourself.</p></section>
+<details id="method"><summary>How the comparison works</summary><p>Each offer uses the same payout slider. A 50% setting counts half its target annual variable pay. Set it to zero to compare fixed pay alone before one-time adjustments.</p><p>Annual balance = fixed cash + variable pay received − 12 × monthly expenses. Year one also adds the joining bonus and subtracts the unreimbursed cost of moving. Following years assume unchanged pay and costs.</p><p>The gap is the difference between the top two annual balances. The break-even estimate changes one input at a time. It rounds the required monthly cost reduction up to the next rupee.</p><p>This model excludes tax, payroll deductions, benefit values, bonus clawbacks, raises and the timing of payments. Consider career growth, team culture and personal priorities separately.</p><p>Calculations run here in your browser. Saving is optional and stores a snapshot in this browser profile. Clear removes it. Anyone with access to the profile may see saved figures.</p></details>
+<footer><span>Built by <strong>Snigdha Deb</strong></span><div class="actions"><a href="https://github.com/snigdhadeb11/offerlens">GitHub</a><a href="https://snigdhadeb11.github.io/product-portfolio/offerlens.html">Case study</a><a href="https://snigdhadeb11.github.io/product-portfolio/">Portfolio</a></div></footer>
+</main><script src="model.js"></script><script src="app.js"></script></body></html>
